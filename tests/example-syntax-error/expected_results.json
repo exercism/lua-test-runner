@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "features": { "tests": ["results_per_test"] },
   "status": "error",
   "message": "./example_syntax_error_spec.lua:1: error loading module 'example_syntax_error' from file './example_syntax_error.lua':\n\t./example_syntax_error.lua:1: syntax error near 'leap_year'"
 }

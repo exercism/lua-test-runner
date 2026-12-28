@@ -6,6 +6,8 @@
 local json = require('dkjson')
 local path = require('pl.path')
 
+local features = {tests = {'results_per_test'}}
+
 local test_file_format = './%s_spec.lua'
 -- Returns the content of the test file if it exists
 local function read_test_file(slug)
@@ -44,7 +46,7 @@ local function exercism_output_handler(options)
 
     local test_file_content = read_test_file(cli_args['slug'])
     local result = {
-        version = 2,
+        features = features,
         tests = {}
     }
     local index = 1
